@@ -1,6 +1,6 @@
 Documentation on the use and administration of ip restrictions.
 
-## Navigating to the Upsert® IP Restriction Manager
+## Access
 The Upsert® IP Restriction Module is only accessible to system administrators. An administrator can navigate to the module in two different ways.
 1. Navigating directly to `/#upsert_IPRestrictions` in the browsers url
 2. Navigating to `Admin > Upsert® IP Restriction Management`
