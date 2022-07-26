@@ -1,4 +1,3 @@
-# Recovering When Locked Out
 Should a situation occur where you are unable to authenticate, you can use the section below to regain access to the system. 
 
 ## On-Site
