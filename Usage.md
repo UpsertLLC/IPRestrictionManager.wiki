@@ -5,7 +5,7 @@ The Upsert® IP Restriction Module is only accessible to system administrators. 
 1. Navigating directly to `/#upsert_IPRestrictions` in the browsers url
 2. Navigating to `Admin > Upsert® IP Restriction Management`
 
-## Administering IP Restrictions
+## Administering
 To create a restriction, you will need to click “Create” from the IP Restrictions module submenu tabs. New restrictions will be in effect when current users navigate, refresh, or authenticate.
 
 The fields presented on the quick create are outlines below:
