@@ -19,5 +19,5 @@ public static function validateUser(string $userId, string $platform, string $ip
 }
 ```
 
-## Sugar cloud
+## SugarCloud
 If you are On-Demand, you will need to submit a support ticket by logging into https://portal.sugarondemand.com/. Please describe the issue you are experiencing, reference the IP Restriction Manager, and provide a link to this documentation along with the database update query.
