@@ -1,12 +1,12 @@
 Documentation on the use and administration of ip restrictions.
 
-## Navigating to the IP Restriction Manager
-The Ip Restriction Module is only accessible to system administrators. An administrator can navigate to the module in two different ways.
-1. Navigating directly to `/#IRM_IPRestrictionManager` in the browsers url
-2. Navigating to `Admin > IP Restriction Management`
+## Navigating to the Upsert® IP Restriction Manager
+The Upsert® IP Restriction Module is only accessible to system administrators. An administrator can navigate to the module in two different ways.
+1. Navigating directly to `/#upsert_IPRestrictions` in the browsers url
+2. Navigating to `Admin > Upsert® IP Restriction Management`
 
 ## Administering IP Restrictions
-To create a restriction, you will need to click “Create” from the IP Restriction Modules submenu tabs. New restrictions will be in effect when current users refresh the browser or reauthenticate.
+To create a restriction, you will need to click “Create” from the IP Restrictions module submenu tabs. New restrictions will be in effect when current users navigate, refresh, or authenticate.
 
 The fields presented on the quick create are outlines below:
 
