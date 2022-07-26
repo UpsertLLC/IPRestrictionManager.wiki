@@ -1,4 +1,3 @@
-# Using the Module
 Documentation on the use and administration of ip restrictions.
 
 ## Navigating to the IP Restriction Manager
