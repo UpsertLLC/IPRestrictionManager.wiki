@@ -26,7 +26,7 @@ The latest pre-built package can be downloaded from [here](https://upsertconsult
 
 ## Build
 
-To build the installer package, you will need to download the contents on this repository and execute:
+To build the installer package, you will need to download the contents of this repository and execute:
 ```
 php build.php
 ```
