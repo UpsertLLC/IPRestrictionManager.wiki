@@ -2,8 +2,8 @@ Documentation on the use and administration of ip restrictions.
 
 ## Access
 The Upsert® IP Restriction Module is only accessible to system administrators. An administrator can navigate to the module in two different ways.
-1. Navigating directly to `/#upsert_IPRestrictions` in the browsers url
-2. Navigating to `Admin > Upsert® IP Restriction Management`
+1. Navigating directly to `/#upsert_IPRestrictions` in your browser
+2. Navigating to `Admin > Upsert® IP Restriction Manager > IP Restrictions`
 
 ## Administering
 To create a restriction, you will need to click “Create” from the IP Restrictions module submenu tabs. When restriction caching is enabled, new restrictions will take effect when users authenticate. Otherwise, restrictions will take effect when a user navigates, refreshes, or authenticates.
@@ -34,3 +34,10 @@ The allowed platforms a user can access.
 Type: Text
 
 A description of the restriction for administrative use.
+
+## Logging
+
+By default, the system is set to log login failures blocked by IP restrictions. To review these logs, you can:
+
+1. Navigate directly to `/#upsert_IPRestrictionLogs` in your browser.
+2. Navigate to `Admin > Upsert® IP Restriction Manager > IP Restriction Logs`
