@@ -19,6 +19,13 @@ Requirements for installation
 * English
 
 # Module Loadable Package
+
+## Download
+
+The latest pre-built package can be downloaded from [here](https://upsertconsulting.com/plugins/ip-restriction-manager/)
+
+## Build
+
 To build the installer package, you will need to download the contents on this repository and execute:
 ```
 php build.php
