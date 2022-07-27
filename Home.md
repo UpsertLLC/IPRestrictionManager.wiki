@@ -18,7 +18,7 @@ Requirements for installation
 ## Supported Languages
 * English
 
-# Generating The Module Loader Package
+# Building Module Loader Package
 To build the installer package, you will need to download the contents on this repository and execute:
 ```
 php build.php
