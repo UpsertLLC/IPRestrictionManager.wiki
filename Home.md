@@ -22,7 +22,7 @@ Requirements for installation
 
 ## Download
 
-The latest pre-built package can be downloaded from [here](https://upsertconsulting.com/plugins/ip-restriction-manager/)
+The latest pre-built package can be downloaded from [here](https://upsertconsulting.com/plugins/ip-restriction-manager/).
 
 ## Build
 
