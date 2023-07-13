@@ -5,21 +5,39 @@ Documentation on the use and administration of ip restrictions.
 To configure the Upsert® IP Restriction Manager, navigating to `Admin > Upsert® IP Restriction Manager > Configuration Settings`. 
 
 ### Status
+
+Type: Dropdown
+
 Determines whether the IP Restriction Manager is enabled or not. When disabled, all restrictions are disabled in the application.
 
 ### Cache Restrictions
+
+Type: Dropdown
+
 Determines whether to cache each users ip restrictions. When enabled, changes to a users restrictions will only take effect when they reauthenticate.
 
 ### Allow Local Access
+
+Type: Dropdown
+
 Determines whether users on the localhost of the applications server can access the plugin. This is beneficial for On-Site instances if troubleshooting is needed.
 
 ### Log Level
+
+Type: Dropdown
+
 The log levels to store. This is used to track user logins and troubleshooting ip restrictions. The recommended value is "Failure".
 
 ### Allow SugarCRM Support Access
+
+Type: Dropdown
+
 Determines whether the SugarCRM Support users are excluded from IP restrictions.
 
 ### Globally Allowed IPs
+
+Type: List
+
 List of IPs that all users are allowed to login from. By default, allows SugarCloud IPs access: 54.153.90.191/32, 54.153.90.96/32.
 
 ## Accessing IP Restrictions
