@@ -3,6 +3,7 @@ Requirements for installation
 
 ## Supported Versions
 * 12.x
+* 13.x
 
 ## Supported Editions
 * Professional
