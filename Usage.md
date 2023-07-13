@@ -6,7 +6,7 @@ The Upsert® IP Restriction Module is only accessible to system administrators. 
 2. Navigating to `Admin > Upsert® IP Restriction Manager > IP Restrictions`
 
 ## Administering
-To create a restriction, you will need to click “Create” from the IP Restrictions module submenu tabs. When restriction caching is enabled, new restrictions will take effect when users authenticate. Otherwise, restrictions will take effect when a user navigates, refreshes, or authenticates.
+To create a restriction, you will need to click “Create” from the IP Restrictions module submenu tab. When restriction caching is enabled, new restrictions will take effect when users authenticate. Otherwise, restrictions will take effect when a user navigates, refreshes, or authenticates.
 
 The fields presented on the quick create are outlines below:
 
